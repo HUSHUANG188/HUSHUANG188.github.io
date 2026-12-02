@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的个人项目</title>
+  <meta name="description" content="个人项目列表：微信小程序、AI 工具、可视化工具和学习工具。">
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #1c1917;
+      --muted: #57534e;
+      --line: #d6d3d1;
+      --link: #1e3a8a;
+      --bg: #fafaf9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --line: #44403c;
+        --link: #93c5fd;
+        --bg: #1c1917;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 2.75rem 1.25rem 3.5rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      font-weight: 650;
+    }
+    header p {
+      margin: 0.8rem 0 0;
+      color: var(--muted);
+    }
+    ol {
+      margin: 1.75rem 0 0;
+      padding: 0 0 0 1.35rem;
+    }
+    li {
+      margin: 0;
+      padding: 1rem 0 1.05rem;
+      border-bottom: 1px solid var(--line);
+    }
+    li::marker { color: var(--muted); font-weight: 600; }
+    h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 650;
+    }
+    li p { margin: 0.35rem 0 0; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--link); text-underline-offset: 0.15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+    .open { margin-top: 0.5rem; }
+    .open a { font-weight: 600; }
+    .reports a { display: block; margin-top: 0.2rem; }
+    footer {
+      margin-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>我的个人项目</h1>
+      <p>这些是我陆陆续续写的个人项目，一共 9 个：微信小程序、AI 工具、可视化工具，还有学习用的页面。每条下面是现在在用的版本。目录里更早的文件还留着，只作记录。</p>
+    </header>
+
+    <ol>
+      <li>
+        <h2>虚拟冰箱</h2>
+        <p>家庭共用的冰箱记录，可以分冷藏、冷冻和门架管理食材，也有临期提醒、AI 配餐和小票识别。</p>
+        <p class="meta">微信小程序，浏览器里跑不了，需要用微信开发者工具打开仓库里的目录。</p>
+        <p class="open"><a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/tree/main/%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91/%E8%99%9A%E6%8B%9F%E5%86%B0%E7%AE%B1">在 GitHub 查看「微信开发/虚拟冰箱」</a></p>
+      </li>
+
+      <li>
+        <h2>文档智能总结助手</h2>
+        <p>上传 TXT、PDF 或 DOCX 生成摘要，也可以把两份文档放在一起对比。</p>
+        <p class="meta">当前版本 app_docx16.html。用到模型时，把代码里的 API Key 换成你自己的。</p>
+        <p class="open"><a href="/%E6%96%87%E6%A1%A3%E6%99%BA%E8%83%BD%E6%80%BB%E7%BB%93%E5%8A%A9%E6%89%8B/app_docx16.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>收件箱项目</h2>
+        <p>随手记一笔，再自动归到待办、日程、知识库或随笔。内容存在这台浏览器里。</p>
+        <p class="meta">当前版本 index_v4.html。</p>
+        <p class="open"><a href="/%E6%94%B6%E4%BB%B6%E7%AE%B1%E9%A1%B9%E7%9B%AE/index_v4.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>番茄钟</h2>
+        <p>番茄工作法计时器。现在用的是 pomodoro-best，把前面几版的优点收在一起了。</p>
+        <p class="meta">入口是 pomodoro-best/index.html。</p>
+        <p class="open"><a href="/%E7%95%AA%E8%8C%84%E9%92%9F/pomodoro-best/index.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>模型六维图</h2>
+        <p>给不同的 AI 模型做六维能力评分，方便放在一起看。</p>
+        <p class="meta">当前版本 2.6版.html。</p>
+        <p class="open"><a href="/%E6%A8%A1%E5%9E%8B%E5%85%AD%E7%BB%B4%E5%9B%BE/2.6%E7%89%88.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>函数图像绘制</h2>
+        <p>在浏览器里画二维和三维函数图像。</p>
+        <p class="meta">当前版本 函数绘图工具2.1.html。</p>
+        <p class="open"><a href="/%E5%87%BD%E6%95%B0%E5%9B%BE%E5%83%8F%E7%BB%98%E5%88%B6/%E5%87%BD%E6%95%B0%E7%BB%98%E5%9B%BE%E5%B7%A5%E5%85%B72.1.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>晶胞可视化工具</h2>
+        <p>看化学晶胞的三维结构。</p>
+        <p class="meta">当前版本 晶胞可视化工具1.6.html。</p>
+        <p class="open"><a href="/%E6%99%B6%E8%83%9E%E5%8F%AF%E8%A7%86%E5%8C%96%E5%B7%A5%E5%85%B7/%E6%99%B6%E8%83%9E%E5%8F%AF%E8%A7%86%E5%8C%96%E5%B7%A5%E5%85%B71.6.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>逻辑代数学习工具</h2>
+        <p>逻辑代数的化简和真值表练习。</p>
+        <p class="meta">当前版本 逻辑代数学习工具V2.html。</p>
+        <p class="open"><a href="/%E9%80%BB%E8%BE%91%E4%BB%A3%E6%95%B0%E5%AD%A6%E4%B9%A0%E5%B7%A5%E5%85%B7/%E9%80%BB%E8%BE%91%E4%BB%A3%E6%95%B0%E5%AD%A6%E4%B9%A0%E5%B7%A5%E5%85%B7V2.html">打开当前版本</a></p>
+      </li>
+
+      <li>
+        <h2>UUMit 调查报告</h2>
+        <p>三份关于 UUMit 平台的调查，分别由不同模型写成，是 Markdown。GitHub Pages 不会把它们排成网页，所以下面链到 GitHub 上的文件。</p>
+        <p class="open reports">
+          <a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/blob/main/UUMit/UUMit%E5%85%A8%E9%9D%A2%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A-2026-09-06-codex.md">UUMit全面调查报告-2026-09-06-codex.md</a>
+          <a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/blob/main/UUMit/UUMit%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A-Kimi.md">UUMit调查报告-Kimi.md</a>
+          <a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/blob/main/UUMit/UUMit-%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A-Qwen.md">UUMit-调查报告-Qwen.md</a>
+        </p>
+      </li>
+    </ol>
+
+    <footer>
+      <p>项目说明在 <a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/blob/main/README.md">README</a>。用到 AI 的页面需要你自己的 API Key，不要把密钥写进页面或提交到仓库，见 <a href="https://github.com/HUSHUANG188/HUSHUANG188.github.io/blob/main/SECURITY.md">SECURITY.md</a>。</p>
+    </footer>
+  </main>
+</body>
+</html>
